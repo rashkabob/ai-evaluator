@@ -1,0 +1,6 @@
+{
+  "name": "AI Model Evaluator",
+  "description": "AI model prompt conversion and performance evaluator for comparing OpenAI and AWS Bedrock models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
